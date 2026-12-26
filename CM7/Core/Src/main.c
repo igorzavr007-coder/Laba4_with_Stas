@@ -76,6 +76,7 @@ char txt_buffer[256];
 
 
 int laba4;
+int laba42;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
