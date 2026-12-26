@@ -74,6 +74,8 @@ UINT bytesRead, bytesWritten;
 uint8_t bmp_buffer[30054];
 char txt_buffer[256];
 
+
+int laba4;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
