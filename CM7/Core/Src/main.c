@@ -36,6 +36,28 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 
+
+
+
+
+
+
+
+
+//Я тут на какал убирай
+
+
+
+
+
+
+
+
+
+
+
+
+
 #ifndef HSEM_ID_0
 #define HSEM_ID_0 (0U) /* HW semaphore 0*/
 #endif
